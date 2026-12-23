@@ -1,7 +1,7 @@
 {
   "id": "FAQ_038",
   "question": "What is the fund's standard deviation?",
-  "answer": "0.81%.",
+  "answer": "12.87% (annualised).",
   "category": "Risk Metrics",
   "keywords": [
     "standard deviation",
@@ -11,5 +11,5 @@
   ],
   "active": true,
   "phase": 1,
-  "data_as_of": "2026-06-30"
+  "data_as_of": "2026-11-30"
 }

@@ -52,10 +52,10 @@ def test_contact_validation(client, bad):
 
 
 @pytest.mark.parametrize("question,expected", [
-    ("Who is the auditor of the fund?", "Forvis Mazars"),
+    ("Who is the auditor of the fund?", "BDO"),
     ("What is the minimum initial investment?", "$100,000"),
-    ("What is the redemption notice period?", "15 calendar days"),
-    ("What is the fund's Sharpe Ratio?", "1.22"),
+    ("What is the redemption notice period?", "1 business day"),
+    ("What is the fund's Sharpe Ratio?", "1.00"),
 ])
 def test_answers_known_questions(client, question, expected):
     r = ask(client, start(client), question)
@@ -64,7 +64,7 @@ def test_answers_known_questions(client, question, expected):
 
 def test_period_guard_never_mixes_up_return_periods(client):
     r = ask(client, start(client), "What has the fund returned over the last two years?")
-    assert "64.92%" in r["answer"] and "93.95%" not in r["answer"]
+    assert "31.26%" in r["answer"] and "65.96%" not in r["answer"]
 
 
 def test_ambiguous_question_asks_for_clarification_with_suggestions(client):
@@ -81,7 +81,7 @@ def test_forward_looking_questions_are_handed_to_the_team(client):
 
 def test_dated_answers_carry_date(client):
     r = ask(client, start(client), "What was the fund's 12-month return?")
-    assert "27.29%" in r["answer"] and "2026-06-30" in r["answer"]
+    assert "5.68%" in r["answer"] and "2026-11-30" in r["answer"]
 
 
 def test_out_of_scope_escalates(client):

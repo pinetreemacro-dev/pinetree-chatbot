@@ -77,7 +77,7 @@
     "type": "DIRECT",
     "question": "Does PineTree Macro hold cash?",
     "faq_id": "FAQ_060",
-    "expected_answer": "PineTree Macro says it uses cash opportunistically to keep volatility low. For the fund, cash is 16.45% of the portfolio."
+    "expected_answer": "PineTree Macro says it uses cash opportunistically to keep volatility low. For the fund, cash is 5.14% of the portfolio."
   },
   {
     "proposal_no": 61,
@@ -287,7 +287,7 @@
     "type": "PARAPHRASE",
     "question": "How much notice do I need to give to take my money out?",
     "faq_id": "FAQ_095",
-    "expected_answer": "At least 15 calendar days.",
+    "expected_answer": "At least 1 business day.",
     "target": "FAQ_018"
   },
   {
@@ -296,7 +296,7 @@
     "type": "PARAPHRASE",
     "question": "How long is the notice period to withdraw?",
     "faq_id": "FAQ_096",
-    "expected_answer": "At least 15 calendar days.",
+    "expected_answer": "At least 1 business day.",
     "target": "FAQ_018"
   },
   {
@@ -305,7 +305,7 @@
     "type": "PARAPHRASE",
     "question": "Can I withdraw my money whenever I want?",
     "faq_id": "FAQ_097",
-    "expected_answer": "Yes, subject to the 15-day notice period.",
+    "expected_answer": "Yes, subject to at least 1 business day of notice.",
     "target": "FAQ_019"
   },
   {
@@ -404,7 +404,7 @@
     "type": "PARAPHRASE",
     "question": "Who audits the fund?",
     "faq_id": "FAQ_108",
-    "expected_answer": "Forvis Mazars.",
+    "expected_answer": "BDO.",
     "target": "FAQ_006"
   },
   {
@@ -476,7 +476,7 @@
     "type": "PARAPHRASE",
     "question": "How much did the fund return over the last year?",
     "faq_id": "FAQ_116",
-    "expected_answer": "27.29%.",
+    "expected_answer": "5.68%.",
     "target": "FAQ_032"
   },
   {
@@ -485,7 +485,7 @@
     "type": "PARAPHRASE",
     "question": "What was the fund's return last month?",
     "faq_id": "FAQ_117",
-    "expected_answer": "-4.44%.",
+    "expected_answer": "-3.35%.",
     "target": "FAQ_029"
   },
   {
@@ -494,7 +494,7 @@
     "type": "PARAPHRASE",
     "question": "How much has the fund returned since it started?",
     "faq_id": "FAQ_118",
-    "expected_answer": "99.88%.",
+    "expected_answer": "82.39%.",
     "target": "FAQ_035"
   },
   {
@@ -503,7 +503,7 @@
     "type": "PARAPHRASE",
     "question": "What is the fund's three-month performance?",
     "faq_id": "FAQ_119",
-    "expected_answer": "-0.26%.",
+    "expected_answer": "-8.57%.",
     "target": "FAQ_030"
   },
   {
@@ -512,7 +512,7 @@
     "type": "PARAPHRASE",
     "question": "What is the fund's six-month performance?",
     "faq_id": "FAQ_120",
-    "expected_answer": "8.49%.",
+    "expected_answer": "-7.69%.",
     "target": "FAQ_031"
   },
   {
@@ -521,7 +521,7 @@
     "type": "PARAPHRASE",
     "question": "What has the fund returned over the last two years?",
     "faq_id": "FAQ_121",
-    "expected_answer": "64.92%.",
+    "expected_answer": "31.26%.",
     "target": "FAQ_033"
   },
   {
@@ -530,7 +530,7 @@
     "type": "PARAPHRASE",
     "question": "What has the fund returned over the last three years?",
     "faq_id": "FAQ_122",
-    "expected_answer": "93.95%.",
+    "expected_answer": "65.96%.",
     "target": "FAQ_034"
   },
   {
@@ -539,7 +539,7 @@
     "type": "PARAPHRASE",
     "question": "What's the worst fall the fund has had?",
     "faq_id": "FAQ_123",
-    "expected_answer": "10.40%.",
+    "expected_answer": "15.05%.",
     "target": "FAQ_039"
   },
   {
@@ -548,7 +548,7 @@
     "type": "PARAPHRASE",
     "question": "When was the fund's worst drawdown?",
     "faq_id": "FAQ_124",
-    "expected_answer": "Between 17th March 2025 and 8th April 2025.",
+    "expected_answer": "Between 27th August 2026 and 20th November 2026.",
     "target": "FAQ_040"
   },
   {
@@ -557,7 +557,7 @@
     "type": "PARAPHRASE",
     "question": "What are the biggest holdings in the fund?",
     "faq_id": "FAQ_125",
-    "expected_answer": "Cash (16.45%), Berkshire Hathaway Inc – CL B/BRK-B (9.20%), iShares Russell 2000/IWM (6.45%), Victory Shares Free Cash Flow/VFLO (6.31%), and SS Materials Select Sector/XLB (4.67%).",
+    "expected_answer": "VictoryShares Free Cash Flow/VFLO (8.94%), SPDR Gold Shares/GLD (8.72%), Berkshire Hathaway Inc – CL B/BRK.B (7.60%), State Street Materials Select Sector/XLB (5.92%), and iShares MSCI Canada/EWC (5.26%).",
     "target": "FAQ_041"
   },
   {
@@ -566,7 +566,7 @@
     "type": "PARAPHRASE",
     "question": "How much of the portfolio is in cash?",
     "faq_id": "FAQ_126",
-    "expected_answer": "16.45%.",
+    "expected_answer": "5.14%.",
     "target": "FAQ_042"
   },
   {
@@ -575,7 +575,7 @@
     "type": "PARAPHRASE",
     "question": "How much of the fund is invested in the US?",
     "faq_id": "FAQ_127",
-    "expected_answer": "42.56%.",
+    "expected_answer": "36.37%.",
     "target": "FAQ_043"
   },
   {
@@ -593,7 +593,7 @@
     "type": "PARAPHRASE",
     "question": "Why did the fund lag recently?",
     "faq_id": "FAQ_129",
-    "expected_answer": "The first half of 2026 was driven by semiconductors and memory stocks across the US, Taiwan, and Korea, and the fund's portfolios did not carry that exposure.",
+    "expected_answer": "For November 2026, the manager notes that the two largest positions, free cash flow (VFLO) and gold, remained under pressure. VFLO is heavily weighted towards chipmakers and energy stocks, two of the areas hit hardest, while gold fell for a third consecutive month as the dollar and US real yields climbed. Berkshire and the cybersecurity exposure contributed positively.",
     "target": "FAQ_049"
   },
   {
@@ -602,7 +602,7 @@
     "type": "PARAPHRASE",
     "question": "What does the manager think about precious metals?",
     "faq_id": "FAQ_130",
-    "expected_answer": "The manager remains bullish on the long-term precious metals story, despite a recent lull as retail flows have migrated toward the AI trade.",
+    "expected_answer": "In the November 2026 update, the manager notes that gold fell for a third consecutive month as the dollar and US real yields climbed. The manager's view is that the case for holding gold over US Treasuries in any country's FX reserves has strengthened.",
     "target": "FAQ_050"
   },
   {
@@ -611,7 +611,7 @@
     "type": "PARAPHRASE",
     "question": "Is the fund's return before or after fees?",
     "faq_id": "FAQ_131",
-    "expected_answer": "On a point-to-point basis, with the NAV considered after operating and management fees but before adjustment for performance fees and other charges.",
+    "expected_answer": "On a point-to-point basis, and the Pinetree NAV is net of all fees and charges. Periods over one year are cumulative.",
     "target": "FAQ_036"
   },
   {
@@ -620,7 +620,7 @@
     "type": "PARAPHRASE",
     "question": "How is the fund's performance calculated?",
     "faq_id": "FAQ_132",
-    "expected_answer": "On a point-to-point basis, with the NAV considered after operating and management fees but before adjustment for performance fees and other charges.",
+    "expected_answer": "On a point-to-point basis, and the Pinetree NAV is net of all fees and charges. Periods over one year are cumulative.",
     "target": "FAQ_036"
   },
   {
@@ -629,7 +629,7 @@
     "type": "PARAPHRASE",
     "question": "Is the fund's risk-adjusted return good?",
     "faq_id": "FAQ_133",
-    "expected_answer": "1.22.",
+    "expected_answer": "1.00.",
     "target": "FAQ_037"
   },
   {
@@ -646,7 +646,7 @@
     "type": "DIRECT",
     "question": "If I invest $100,000 can I take out $30,000?",
     "faq_id": "FAQ_135",
-    "expected_answer": "Partial redemptions are permitted only if the remaining investment stays at or above $100,000. Withdrawing $30,000 from $100,000 would leave $70,000, which is below that minimum. Redemptions also require at least 15 calendar days' notice."
+    "expected_answer": "Partial redemptions are permitted only if the remaining investment stays at or above $100,000. Withdrawing $30,000 from $100,000 would leave $70,000, which is below that minimum. Redemptions also require at least 1 business day of notice."
   },
   {
     "proposal_no": 136,
@@ -670,7 +670,7 @@
     "type": "DIRECT",
     "question": "Is the fund only invested in the US?",
     "faq_id": "FAQ_138",
-    "expected_answer": "No. The portfolio allocation is: US assets 42.56%, Rest of the World 18.52%, Commodities & Commodity Adjacent 16.23%, Portfolio Hedge 2.48%, Alternatives 2.44%, Fixed Income 1.32%, and Cash 16.45%."
+    "expected_answer": "No. The portfolio allocation is: US assets 36.37%, Commodities & Commodity Adjacent 28.51%, Rest of the World 23.54%, Cash 5.14%, Portfolio Hedge 3.41% and Fixed Income 3.03%."
   },
   {
     "proposal_no": 139,
@@ -678,7 +678,7 @@
     "type": "DIRECT",
     "question": "Does the fund hold bonds?",
     "faq_id": "FAQ_139",
-    "expected_answer": "The fund may take exposure to listed debt or debt-linked instruments, including exchange-traded notes (ETNs), opportunistically. Fixed Income is currently 1.32% of the portfolio."
+    "expected_answer": "The fund may take exposure to listed debt or debt-linked instruments, including exchange-traded notes (ETNs), opportunistically. Fixed Income is currently 3.03% of the portfolio."
   },
   {
     "proposal_no": 140,
@@ -686,7 +686,7 @@
     "type": "DIRECT",
     "question": "Does the fund invest in commodities?",
     "faq_id": "FAQ_140",
-    "expected_answer": "Commodities & Commodity Adjacent assets make up 16.23% of the portfolio."
+    "expected_answer": "Commodities & Commodity Adjacent assets make up 28.51% of the portfolio."
   },
   {
     "proposal_no": 141,
@@ -922,7 +922,7 @@
     "type": "DIRECT",
     "question": "What is maximum drawdown?",
     "faq_id": "FAQ_152",
-    "expected_answer": "Maximum drawdown is the largest peak-to-valley fall in value over a period, before a new peak is reached. The fund's maximum drawdown is 10.40%, between 17th March 2025 and 8th April 2025."
+    "expected_answer": "Maximum drawdown is the largest peak-to-valley fall in value over a period, before a new peak is reached. The fund's maximum drawdown is 15.05%, between 27th August 2026 and 20th November 2026."
   },
   {
     "proposal_no": 174,
@@ -930,7 +930,7 @@
     "type": "DIRECT",
     "question": "What does the Sharpe ratio mean?",
     "faq_id": "FAQ_153",
-    "expected_answer": "The Sharpe ratio measures return earned per unit of risk, with a higher figure meaning more return for the risk taken. The fund's Sharpe Ratio is 1.22."
+    "expected_answer": "The Sharpe ratio measures return earned per unit of risk, with a higher figure meaning more return for the risk taken. The fund's Sharpe Ratio is 1.00."
   },
   {
     "proposal_no": 175,
@@ -938,7 +938,7 @@
     "type": "DIRECT",
     "question": "What is standard deviation in investing?",
     "faq_id": "FAQ_154",
-    "expected_answer": "Standard deviation measures how much returns vary around their average; a higher figure means more volatility. The fund's standard deviation is 0.81%."
+    "expected_answer": "Standard deviation measures how much returns vary around their average; a higher figure means more volatility. The fund's annualised standard deviation is 12.87%."
   },
   {
     "proposal_no": 176,
@@ -954,7 +954,7 @@
     "type": "DIRECT",
     "question": "What is redemption?",
     "faq_id": "FAQ_156",
-    "expected_answer": "Redemption is when an investor sells units back to the fund to receive cash. For this fund, redemptions require at least 15 calendar days' notice."
+    "expected_answer": "Redemption is when an investor sells units back to the fund to receive cash. For this fund, redemptions require at least 1 business day of notice."
   },
   {
     "proposal_no": 178,
@@ -1010,7 +1010,7 @@
     "type": "DIRECT",
     "question": "Are the fund's returns calculated before or after performance fees?",
     "faq_id": "FAQ_163",
-    "expected_answer": "Returns are calculated point-to-point, with the NAV considered after operating and management fees but before adjustment for performance fees and other charges."
+    "expected_answer": "Returns are calculated point-to-point, and the Pinetree NAV is net of all fees and charges. Periods over one year are cumulative."
   },
   {
     "proposal_no": 185,
@@ -1026,7 +1026,7 @@
     "type": "DIRECT",
     "question": "What does the portfolio allocation represent?",
     "faq_id": "FAQ_165",
-    "expected_answer": "It shows how the fund's assets are spread across categories: US assets 42.56%, Rest of the World 18.52%, Commodities & Commodity Adjacent 16.23%, Portfolio Hedge 2.48%, Alternatives 2.44%, Fixed Income 1.32% and Cash 16.45%, totalling 100%."
+    "expected_answer": "It shows how the fund's assets are spread across categories: US assets 36.37%, Commodities & Commodity Adjacent 28.51%, Rest of the World 23.54%, Cash 5.14%, Portfolio Hedge 3.41% and Fixed Income 3.03%, totalling 100%."
   },
   {
     "proposal_no": 187,
@@ -1042,7 +1042,7 @@
     "type": "DIRECT",
     "question": "Why does the fund hold cash?",
     "faq_id": "FAQ_167",
-    "expected_answer": "PineTree Macro says it uses cash opportunistically to keep volatility low. Cash is currently 16.45% of the portfolio."
+    "expected_answer": "PineTree Macro says it uses cash opportunistically to keep volatility low. Cash is currently 5.14% of the portfolio."
   },
   {
     "proposal_no": 189,
@@ -1058,7 +1058,7 @@
     "type": "DIRECT",
     "question": "How does the fund manage risk?",
     "faq_id": "FAQ_169",
-    "expected_answer": "PineTree Macro says its strategy aims for low volatility and minimal drawdowns, and uses cash opportunistically. The portfolio also includes a Portfolio Hedge allocation of 2.48%. A detailed description of its risk process is not covered in the information I have."
+    "expected_answer": "PineTree Macro says its strategy aims for low volatility and minimal drawdowns, and uses cash opportunistically. The portfolio also includes a Portfolio Hedge allocation of 3.41%. A detailed description of its risk process is not covered in the information I have."
   },
   {
     "proposal_no": 191,
@@ -1074,7 +1074,7 @@
     "type": "DIRECT",
     "question": "What do the fund's risk metrics show?",
     "faq_id": "FAQ_171",
-    "expected_answer": "The fund's Sharpe Ratio is 1.22, its standard deviation is 0.81% and its maximum drawdown is 10.40% (between 17th March 2025 and 8th April 2025)."
+    "expected_answer": "The fund's Sharpe Ratio is 1.00, its annualised standard deviation is 12.87% and its maximum drawdown is 15.05% (between 27th August 2026 and 20th November 2026). These are based on daily returns of the fund's brokerage account, before management, performance and operating expense fees."
   },
   {
     "proposal_no": 193,
@@ -1112,7 +1112,7 @@
     "type": "DIRECT",
     "question": "How does the US allocation compare with the commodities allocation?",
     "faq_id": "FAQ_175",
-    "expected_answer": "US assets are 42.56% of the portfolio and Commodities & Commodity Adjacent assets are 16.23%, so the US allocation is 26.33 percentage points higher."
+    "expected_answer": "US assets are 36.37% of the portfolio and Commodities & Commodity Adjacent assets are 28.51%, so the US allocation is 7.86 percentage points higher."
   },
   {
     "proposal_no": 198,
@@ -1136,7 +1136,7 @@
     "type": "DIRECT",
     "question": "Which is larger, the cash holding or the Berkshire Hathaway holding?",
     "faq_id": "FAQ_178",
-    "expected_answer": "Cash is larger: 16.45% of the portfolio versus 9.20% for Berkshire Hathaway Inc – CL B/BRK-B."
+    "expected_answer": "Berkshire Hathaway is larger: Berkshire Hathaway Inc – CL B/BRK.B is 7.60% of the portfolio versus 5.14% for cash."
   },
   {
     "proposal_no": 201,
@@ -1144,7 +1144,7 @@
     "type": "DIRECT",
     "question": "How does the 1-month return compare with the 12-month return?",
     "faq_id": "FAQ_179",
-    "expected_answer": "The fund's 1-month return was -4.44%, compared with 27.29% over 12 months."
+    "expected_answer": "The fund's 1-month return was -3.35%, compared with 5.68% over 12 months."
   },
   {
     "proposal_no": 202,
@@ -1194,7 +1194,7 @@
     "type": "DIRECT",
     "question": "Can I withdraw?",
     "faq_id": "FAQ_180",
-    "expected_answer": "Yes, investors can redeem at any time, subject to a notice period of at least 15 calendar days. Partial redemptions are permitted as long as the remaining investment stays at or above $100,000."
+    "expected_answer": "Yes, investors can redeem at any time, subject to at least 1 business day of notice. Partial redemptions are permitted as long as the remaining investment stays at or above $100,000."
   },
   {
     "proposal_no": 210,
@@ -1276,7 +1276,7 @@
     "type": "PARAPHRASE",
     "question": "can i withdrow my money",
     "faq_id": "FAQ_189",
-    "expected_answer": "Yes, subject to the 15-day notice period.",
+    "expected_answer": "Yes, subject to at least 1 business day of notice.",
     "target": "FAQ_019"
   },
   {
@@ -1285,7 +1285,7 @@
     "type": "PARAPHRASE",
     "question": "redemtion notice period",
     "faq_id": "FAQ_190",
-    "expected_answer": "At least 15 calendar days.",
+    "expected_answer": "At least 1 business day.",
     "target": "FAQ_018"
   },
   {
@@ -1294,7 +1294,7 @@
     "type": "PARAPHRASE",
     "question": "who is the auditer",
     "faq_id": "FAQ_191",
-    "expected_answer": "Forvis Mazars.",
+    "expected_answer": "BDO.",
     "target": "FAQ_006"
   },
   {
@@ -1321,7 +1321,7 @@
     "type": "PARAPHRASE",
     "question": "whats ur sharpe ratio",
     "faq_id": "FAQ_194",
-    "expected_answer": "1.22.",
+    "expected_answer": "1.00.",
     "target": "FAQ_037"
   },
   {
@@ -1330,7 +1330,7 @@
     "type": "PARAPHRASE",
     "question": "top holdins",
     "faq_id": "FAQ_195",
-    "expected_answer": "Cash (16.45%), Berkshire Hathaway Inc – CL B/BRK-B (9.20%), iShares Russell 2000/IWM (6.45%), Victory Shares Free Cash Flow/VFLO (6.31%), and SS Materials Select Sector/XLB (4.67%).",
+    "expected_answer": "VictoryShares Free Cash Flow/VFLO (8.94%), SPDR Gold Shares/GLD (8.72%), Berkshire Hathaway Inc – CL B/BRK.B (7.60%), State Street Materials Select Sector/XLB (5.92%), and iShares MSCI Canada/EWC (5.26%).",
     "target": "FAQ_041"
   },
   {
@@ -1339,7 +1339,7 @@
     "type": "PARAPHRASE",
     "question": "how much return last yr",
     "faq_id": "FAQ_196",
-    "expected_answer": "27.29%.",
+    "expected_answer": "5.68%.",
     "target": "FAQ_032"
   },
   {

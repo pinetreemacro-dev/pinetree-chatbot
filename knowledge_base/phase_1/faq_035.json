@@ -1,7 +1,7 @@
 {
   "id": "FAQ_035",
   "question": "What is the fund's return since inception?",
-  "answer": "99.88%.",
+  "answer": "82.39%.",
   "category": "Performance Figures",
   "keywords": [
     "since inception return",
@@ -12,5 +12,5 @@
   ],
   "active": true,
   "phase": 1,
-  "data_as_of": "2026-06-30"
+  "data_as_of": "2026-11-30"
 }

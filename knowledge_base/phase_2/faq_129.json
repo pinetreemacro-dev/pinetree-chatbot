@@ -1,10 +1,10 @@
 {
   "id": "FAQ_129",
   "question": "Why did the fund lag recently?",
-  "answer": "The first half of 2026 was driven by semiconductors and memory stocks across the US, Taiwan, and Korea, and the fund's portfolios did not carry that exposure.",
+  "answer": "For November 2026, the manager notes that the two largest positions, free cash flow (VFLO) and gold, remained under pressure. VFLO is heavily weighted towards chipmakers and energy stocks, two of the areas hit hardest, while gold fell for a third consecutive month as the dollar and US real yields climbed. Berkshire and the cybersecurity exposure contributed positively.",
   "category": "Market Commentary",
   "keywords": [],
   "active": true,
   "phase": 2,
-  "data_as_of": "2026-06-30"
+  "data_as_of": "2026-11-30"
 }

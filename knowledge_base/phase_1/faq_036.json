@@ -1,7 +1,7 @@
 {
   "id": "FAQ_036",
   "question": "How are the fund's returns calculated?",
-  "answer": "On a point-to-point basis, with the NAV considered after operating and management fees but before adjustment for performance fees and other charges.",
+  "answer": "On a point-to-point basis, and the Pinetree NAV is net of all fees and charges. Periods over one year are cumulative.",
   "category": "Performance Figures",
   "keywords": [
     "how returns calculated",
@@ -13,5 +13,5 @@
   ],
   "active": true,
   "phase": 1,
-  "data_as_of": "2026-06-30"
+  "data_as_of": "2026-11-30"
 }

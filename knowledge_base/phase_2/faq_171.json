@@ -1,10 +1,10 @@
 {
   "id": "FAQ_171",
   "question": "What do the fund's risk metrics show?",
-  "answer": "The fund's Sharpe Ratio is 1.22, its standard deviation is 0.81% and its maximum drawdown is 10.40% (between 17th March 2025 and 8th April 2025).",
+  "answer": "The fund's Sharpe Ratio is 1.00, its annualised standard deviation is 12.87% and its maximum drawdown is 15.05% (between 27th August 2026 and 20th November 2026). These are based on daily returns of the fund's brokerage account, before management, performance and operating expense fees.",
   "category": "Risk Metrics",
   "keywords": [],
   "active": true,
   "phase": 2,
-  "data_as_of": "2026-06-30"
+  "data_as_of": "2026-11-30"
 }
